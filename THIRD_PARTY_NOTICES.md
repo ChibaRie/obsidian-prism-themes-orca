@@ -2,6 +2,14 @@
 
 > `obsidian-prism-themes-orca` 为独立的 Orca 原生纯数据主题插件仓库（[ChibaRie/obsidian-prism-themes-orca](https://github.com/ChibaRie/obsidian-prism-themes-orca)），基于 [Tisu769871669/orca-obsidian-prism](https://github.com/Tisu769871669/orca-obsidian-prism)（2026-12-03 初版）与 `RMvdesi/obsidian-prism` (`v1.0.9-beta.2`, `GPL-3.0-only`) 色彩令牌适配维护，与 Tisu769871669、RMvdesi 及 Stably AI 无官方背书关系。
 
+## Landscape and Spectrum editions / 壁纸及配色来源（2026-12-26）
+
+The seven scene editions adapt the wallpaper assets and palette sampling of [XiGuaOhh/codex-prism](https://github.com/XiGuaOhh/codex-prism) (XiGuaOhh and contributors, GPL-3.0-only), via [ChibaRie/OrcaObsidianPrism at 67f4cf5](https://github.com/ChibaRie/OrcaObsidianPrism/tree/67f4cf5a8921046c90c787a5eb83576ae2d75504/orca-obsidian-prism). The corresponding sources are public:
+
+- [Landscape renderer](https://github.com/ChibaRie/OrcaObsidianPrism/blob/67f4cf5a8921046c90c787a5eb83576ae2d75504/orca-obsidian-prism/src/wallpaper-scenes.js): `renderSceneDataUrl(key, true)` gives each 1920 × 1080 WebP.
+- [Palette sampler](https://github.com/ChibaRie/OrcaObsidianPrism/blob/67f4cf5a8921046c90c787a5eb83576ae2d75504/orca-obsidian-prism/src/wallpaper-color.js): the four tones were sampled at 40 × 28 pixels and saved in the app and terminal theme data. No sampling code runs in Orca.
+- [Prism-Spectrum source](https://github.com/ChibaRie/OrcaObsidianPrism/blob/67f4cf5a8921046c90c787a5eb83576ae2d75504/orca-obsidian-prism/assets/spectrum/Prism-Spectrum.mp4): re-encoded as a silent 1600 × 900 H.264 loop at 20 fps, with the first frame exported as a static WebP.
+
 --- BEGIN UPSTREAM GPL NOTICE ---
 # Third-Party Open Source Notices & Upstream Credits
 

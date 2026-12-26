@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "obsidian-prism-themes",
   "name": "Obsidian Prism for Orca",
-  "version": "2.2.6",
+  "version": "2.3.0",
   "execution": "data",
   "license": "GPL-3.0-only",
   "author": {
@@ -11,23 +11,31 @@
   },
   "repository": "https://github.com/ChibaRie/obsidian-prism-themes-orca",
   "homepage": "https://github.com/ChibaRie/obsidian-prism-themes-orca",
-  "description": "6 套原生 79-Token Orca 界面主题与配套 16 色终端主题（深空黑曜 / 钛晶深蓝 / 暖炭玄岩 / 白昼冷晶 / 暖白画册 / 星云钛白），完整覆盖编辑器语法高亮、Git Diff、聊天区域与柔和静态光学底纹。基于 Tisu769871669/orca-obsidian-prism 与 RMvdesi/obsidian-prism 色彩令牌适配（GPL-3.0-only）。",
+  "description": "13 套界面与同名 16 色终端主题：6 套经典配色、6 幅离线风景和 12 秒无声循环的 Prism-Spectrum。选用风景或流光主题后，将终端「背景不透明度」调至 80% 左右即可看见壁纸。",
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.254"
   },
   "capabilities": [],
   "cover": {
     "path": "images/cover.png",
-    "alt": "Obsidian Prism for Orca: 6 native 79-token UI themes and matching 16-color terminal themes"
+    "alt": "Obsidian Prism for Orca: Prism-Spectrum and the six landscape themes, each with a matching terminal palette."
   },
   "screenshots": [
     {
+      "path": "images/screenshot-scenes.png",
+      "alt": "Aurora, Afterglow, Moonrise, Haze, Dunes and Lagoon wallpaper previews with their sampled accent colors."
+    },
+    {
       "path": "images/screenshot-dark-themes.png",
-      "alt": "Dark themes: Obsidian Dark, Titanium Dark, and Warm Charcoal with syntax highlighting, git diff, and 16-color terminal palettes"
+      "alt": "Obsidian Dark, Titanium Dark and Warm Charcoal: syntax, Git changes and terminal colors."
     },
     {
       "path": "images/screenshot-light-themes.png",
-      "alt": "Light themes: Daylight Crystal, Warm Alabaster, and Titanium Nebula with syntax highlighting, git diff, and 16-color terminal palettes"
+      "alt": "Daylight Crystal, Warm Alabaster and Titanium Nebula: syntax, Git changes and terminal colors."
+    },
+    {
+      "path": "images/screenshot-spectrum.png",
+      "alt": "A still from the Prism-Spectrum loop and its dark terminal palette."
     }
   ],
   "contributes": {
@@ -61,6 +69,41 @@
         "id": "prism-nebula",
         "title": "Obsidian Prism · 星云钛白 (Titanium Nebula)",
         "path": "themes/prism-nebula.json"
+      },
+      {
+        "id": "prism-aurora",
+        "title": "Obsidian Prism · 极光湾 (Aurora)",
+        "path": "themes/prism-aurora.json"
+      },
+      {
+        "id": "prism-ember",
+        "title": "Obsidian Prism · 晚霞 (Afterglow)",
+        "path": "themes/prism-ember.json"
+      },
+      {
+        "id": "prism-moon",
+        "title": "Obsidian Prism · 月海 (Moonrise)",
+        "path": "themes/prism-moon.json"
+      },
+      {
+        "id": "prism-mist",
+        "title": "Obsidian Prism · 雾岚 (Haze)",
+        "path": "themes/prism-mist.json"
+      },
+      {
+        "id": "prism-dune",
+        "title": "Obsidian Prism · 暖沙 (Dunes)",
+        "path": "themes/prism-dune.json"
+      },
+      {
+        "id": "prism-lagoon",
+        "title": "Obsidian Prism · 碧湖 (Lagoon)",
+        "path": "themes/prism-lagoon.json"
+      },
+      {
+        "id": "prism-spectrum",
+        "title": "Obsidian Prism · 棱镜流光 (Prism-Spectrum)",
+        "path": "themes/prism-spectrum.json"
       }
     ],
     "terminalThemes": [
@@ -93,6 +136,41 @@
         "id": "prism-nebula",
         "title": "Obsidian Prism · 星云钛白 (Titanium Nebula)",
         "path": "terminal/prism-nebula.json"
+      },
+      {
+        "id": "prism-aurora",
+        "title": "Obsidian Prism · 极光湾 (Aurora)",
+        "path": "terminal/prism-aurora.json"
+      },
+      {
+        "id": "prism-ember",
+        "title": "Obsidian Prism · 晚霞 (Afterglow)",
+        "path": "terminal/prism-ember.json"
+      },
+      {
+        "id": "prism-moon",
+        "title": "Obsidian Prism · 月海 (Moonrise)",
+        "path": "terminal/prism-moon.json"
+      },
+      {
+        "id": "prism-mist",
+        "title": "Obsidian Prism · 雾岚 (Haze)",
+        "path": "terminal/prism-mist.json"
+      },
+      {
+        "id": "prism-dune",
+        "title": "Obsidian Prism · 暖沙 (Dunes)",
+        "path": "terminal/prism-dune.json"
+      },
+      {
+        "id": "prism-lagoon",
+        "title": "Obsidian Prism · 碧湖 (Lagoon)",
+        "path": "terminal/prism-lagoon.json"
+      },
+      {
+        "id": "prism-spectrum",
+        "title": "Obsidian Prism · 棱镜流光 (Prism-Spectrum)",
+        "path": "terminal/prism-spectrum.json"
       }
     ]
   },
